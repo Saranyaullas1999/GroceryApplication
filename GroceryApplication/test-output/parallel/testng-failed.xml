@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [parallel]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Test1(failed)">
+    <parameter name="browsers" value="chrome"/>
+    <classes>
+      <class name="testscripts.ManageContactTest">
+        <methods>
+          <include name="driverQuit"/>
+          <include name="initializeBrowser"/>
+          <include name="verifyUserIsAbleToUpdateContactDetails"/>
+        </methods>
+      </class> <!-- testscripts.ManageContactTest -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+  <test thread-count="5" parallel="tests" name="Test2(failed)">
+    <parameter name="browsers" value="chrome"/>
+    <classes>
+      <class name="testscripts.HomeTest">
+        <methods>
+          <include name="driverQuit"/>
+          <include name="initializeBrowser"/>
+          <include name="verifyUserIsAbleToSuccessfullyLogout"/>
+        </methods>
+      </class> <!-- testscripts.HomeTest -->
+    </classes>
+  </test> <!-- Test2(failed) -->
+</suite> <!-- Failed suite [parallel] -->
